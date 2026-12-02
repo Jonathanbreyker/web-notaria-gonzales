@@ -789,3 +789,47 @@ body {
         height: 242px;
     }
 }
+
+/* --- LIBRO DE RECLAMACIONES VIRTUAL --- */
+.reclamaciones-container {
+    margin-top: 25px; /* Espacio prudente debajo de las redes sociales */
+    display: flex;
+    justify-content: flex-start; /* Alineado a la izquierda en escritorio */
+    width: 100%;
+}
+
+.reclamaciones-link {
+    display: inline-block;
+    max-width: 320px; /* Tamaño del banner en pantalla */
+    width: 100%;
+    text-decoration: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.reclamaciones-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Sombra elegante */
+}
+
+/* Efecto visual al pasar el cursor */
+.reclamaciones-link:hover {
+    transform: translateY(-4px); /* Se eleva sutilmente */
+    box-shadow: 0 8px 20px rgba(197, 155, 39, 0.25); /* Resplandor dorado/azul suave */
+}
+
+/* Adaptación para pantallas pequeñas (móviles) */
+@media (max-width: 768px) {
+    .reclamaciones-container {
+        justify-content: center; /* Centrado en móviles para mejor balance */
+        margin-top: 20px;
+    }
+    
+    .reclamaciones-link {
+        max-width: 280px; /* Ligeramente más compacto en celulares */
+    }
+}
