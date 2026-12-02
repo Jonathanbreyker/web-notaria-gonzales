@@ -422,13 +422,66 @@ body {
 /* ADAPTABILIDAD PARA MÓVILES */
 @media (max-width: 768px) {
     .navbar {
-        flex-direction: column;
-        gap: 15px;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 12px;
+        gap: 8px;
+        width: 100%;
+    }
+
+    .logo a {
+        font-size: 1rem;
+        white-space: nowrap;
+    }
+
+    .nav-menu {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        gap: 6px;
+        overflow-x: auto;
+        max-width: 100%;
+        padding-bottom: 2px;
+        scrollbar-width: none;
+    }
+
+    .nav-menu::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-menu li {
+        flex-shrink: 0;
+    }
+
+    .nav-menu li a {
+        padding: 6px 8px;
+        font-size: 0.82rem;
+        white-space: nowrap;
+    }
+
+    .btn-cita {
+        margin-left: 0 !important;
+        padding: 7px 11px;
+        font-size: 0.78rem;
+        gap: 6px;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+
+    .btn-cita i {
+        font-size: 0.9rem;
+    }
+
+    .container {
+        padding: 0 16px;
     }
 
     .about-grid,
     .contact-grid {
         grid-template-columns: 1fr;
+        gap: 25px;
     }
 
     .search-form {
