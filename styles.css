@@ -660,6 +660,7 @@ body {
     color: #ffffff; /* Texto blanco para contraste */
     box-shadow: 0 4px 10px rgba(197, 155, 39, 0.3);
     transform: translateY(-2px);
+    }
     /* CORRECCIÓN PUNTUAL PARA EL BOTÓN DE CITA EN CELULAR */
     .nav-item-btn, 
     .btn-cita {
