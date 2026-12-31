@@ -727,12 +727,7 @@ body {
 .hex-caption {
     position: absolute;
     inset: 0;
-    background: linear-gradient(
-        to top,
-        rgba(15, 34, 61, 0.92) 0%,
-        rgba(15, 34, 61, 0.35) 45%,
-        transparent 75%
-    );
+    background: linear-gradient(to top, rgba(15, 34, 61, 0.92) 0%, rgba(15, 34, 61, 0.35) 45%, transparent 75%);
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
@@ -805,7 +800,9 @@ body {
     text-decoration: none;
     border-radius: 12px;
     overflow: hidden;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
 }
 
 .reclamaciones-img {
@@ -828,34 +825,73 @@ body {
         justify-content: center; /* Centrado en móviles para mejor balance */
         margin-top: 20px;
     }
-    
+
     .reclamaciones-link {
         max-width: 280px; /* Ligeramente más compacto en celulares */
     }
 }
 
+
 /* ==========================================================================
-   ADORNO TEMPORAL NAVIDEÑO - ARBOLITO GIRATORIO EN SU EJE (LADO IZQUIERDO)
+   ADORNO TEMPORAL AÑO NUEVO - FUEGOS ARTIFICIALES INSTITUCIONALES
    ========================================================================== */
-.arbol-navidad-widget {
+.anonuevo-widget {
     position: fixed;
-    left: 18px;
+    left: 16px;
     top: 52%;
     transform: translateY(-50%);
     z-index: 900;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 6px;
-    padding: 12px 10px;
+    gap: 4px;
+    padding: 10px;
     border-radius: 18px;
-    background: radial-gradient(circle at center, rgba(26, 54, 93, 0.88) 0%, rgba(15, 34, 61, 0.95) 100%);
+    background: radial-gradient(circle at center, rgba(26, 54, 93, 0.86) 0%, rgba(15, 34, 61, 0.95) 100%);
     border: 1px solid rgba(197, 155, 39, 0.55);
     box-shadow:
         0 12px 28px rgba(15, 34, 61, 0.28),
-        0 0 18px rgba(197, 155, 39, 0.18);
+        0 0 18px rgba(197, 155, 39, 0.2);
     backdrop-filter: blur(4px);
-    pointer-events: none; /* No bloquea clics en la página */
+    pointer-events: none;
+}
+
+#fuegosCanvas {
+    width: 170px;
+    height: 180px;
+    display: block;
+}
+
+.anonuevo-texto {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: #f3d06c;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.75);
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .anonuevo-widget {
+        left: 8px;
+        top: auto;
+        bottom: 14px;
+        transform: none;
+        padding: 6px;
+        border-radius: 12px;
+        gap: 2px;
+    }
+
+    #fuegosCanvas {
+        width: 92px;
+        height: 98px;
+    }
+
+    .anonuevo-texto {
+        font-size: 0.52rem;
+        letter-spacing: 0.7px;
+    }
 }
 
 .arbol-escena {
@@ -882,6 +918,7 @@ body {
 }
 
 /* Ocultar en pantallas pequeñas para no tapar el contenido móvil */
+/* Adaptación compacta para celulares sin tapar el contenido */
 @media (max-width: 768px) {
     .arbol-navidad-widget {
         left: 8px;
